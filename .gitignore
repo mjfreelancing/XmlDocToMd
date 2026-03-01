@@ -1,0 +1,51 @@
+## Build outputs
+[Bb]in/
+[Oo]bj/
+out/
+artifacts/
+
+## User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+## IDE / Editor folders
+.vs/
+.vscode/
+.idea/
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+!packages/build/
+
+## Test / coverage artifacts
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+
+## Logs and diagnostics
+*.log
+*.tmp
+*.cache
+
+## OS-generated files
+.DS_Store
+Thumbs.db
+
+## Rider / ReSharper
+_ReSharper*/
+*.ReSharper
+
+## Dotnet local tools and generated config
+.dotnet/
+
+## Local environment files
+.env
+.env.*
+!.env.example
